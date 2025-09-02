@@ -1,0 +1,40 @@
+# Entorno virtual
+venv/
+ENV/
+env/
+.venv/
+
+# Archivos de Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración del editor
+.vscode/
+.idea/
+
+# Archivos de logs
+*.log
+
+# Archivos de prueba y cobertura
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# Archivos de bases de datos locales
+*.sqlite3
+*.db
+
+# Entorno de desarrollo o despliegue
+.env
+*.env
+
+# Otros archivos innecesarios
+*.bak
+*.swp
